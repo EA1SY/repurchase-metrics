@@ -1,0 +1,4 @@
+user_action.csv
+.venv/
+__pycache__/
+*.pyc
